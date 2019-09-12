@@ -6,3 +6,4 @@
 * adicionar zumbi evento.
 * adicionar duca evento.
 * criar event coin e um npc para trocar tem items especiais.
+* adicionar uma maneira de pegar o falcon da DEMON OAK.
