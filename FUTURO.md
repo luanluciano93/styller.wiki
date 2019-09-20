@@ -10,3 +10,4 @@
 * adicionar married system.
 * adicionar achievements.
 * mudar o npc dufi para eremo.
+* adicionar quest de premio diario.
