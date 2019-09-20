@@ -2,7 +2,6 @@
 * fazer um castelo em premium city.
 * adicionar o auto loot.
 * arrumar os items vips.
-* adicionar battlefield evento.
 * adicionar zumbi evento.
 * adicionar duca evento.
 * criar event coin e um npc para trocar tem items especiais.
@@ -10,3 +9,4 @@
 * adicionar task system.
 * adicionar married system.
 * adicionar achievements.
+* mudar o npc dufi para eremo.
