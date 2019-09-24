@@ -7,5 +7,9 @@ Version 1.0
 * Adicionado auction system.
 * Adicionado server save.
 * Adicionado battlefield evento.
-* Adicionado event coin.
+* Adicionado duca evento.
+* Adicionado zumbi evento.
+* Adicionado event coin e troféus para zumbi evento e duca evento.
+* Adicionado trainer offline.
+* Adicionado a função eventActive().
 * Fixado alguns bugs no mapa.
