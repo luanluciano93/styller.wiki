@@ -12,4 +12,9 @@ Version 1.0
 * Adicionado event coin e troféus para zumbi evento e duca evento.
 * Adicionado trainer offline.
 * Adicionado a função eventActive().
+* Adicionado achievements.
+* Adicionado task system com boss room.
+* Removido arquivo compat.lua.
+* Adicionado castelo e a Queen Catarine na premium city.
+* Adicionado templo de Tiquanda.
 * Fixado alguns bugs no mapa.
