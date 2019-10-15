@@ -11,3 +11,4 @@ Futuros updates:
 * upgrade system.
 * arrumar segunda promotion
 • colocar yalahari quest
+• arrumar auction system
