@@ -10,5 +10,5 @@ Futuros updates:
 * adicionar quest de premio diario.
 * upgrade system.
 * arrumar segunda promotion
-• colocar yalahari quest
-• arrumar auction system
+* colocar yalahari quest
+* arrumar auction system
