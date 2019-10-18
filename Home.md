@@ -13,3 +13,4 @@ Futuros updates:
 * colocar yalahari quest
 * arrumar auction system
 * arrumar a questão dos outfits no battlefield (voltar quando terminar)
+* remover todas as função locais de addEvents
