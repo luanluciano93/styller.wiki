@@ -12,3 +12,4 @@ Futuros updates:
 * arrumar segunda promotion
 * colocar yalahari quest
 * arrumar auction system
+* arrumar a questão dos outfits no battlefield (voltar quando terminar)
