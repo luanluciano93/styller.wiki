@@ -12,3 +12,4 @@ Futuros updates:
 * arrumar auction system
 * arrumar a questão dos outfits no battlefield (voltar quando terminar)
 * remover todas as função locais de addEvents
+* arrumar a questão dos outfits no duca (voltar quando terminar) e na mudança de times
