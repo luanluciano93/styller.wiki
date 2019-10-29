@@ -11,3 +11,5 @@ Futuros updates:
 * arrumar auction system
 * voltar ao outfit inicial do jogador quando encerrar os eventos battlefield e duca
 * testar todas as função locais de addEvents
+* adicionar war system por talkactions
+* configurar o daily quest.
