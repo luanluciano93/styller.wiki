@@ -17,4 +17,7 @@ Version 1.0
 * Removido arquivo compat.lua.
 * Adicionado castelo e a Queen Catarine na premium city.
 * Adicionado templo de Tiquanda.
-* Fixado alguns bugs no mapa.
+* Adicionado daily quest (prêmios ainda não configurados).
+* Reformulado o save para cada 3 horas na função onTimer (retirado função onThink).
+* Adicionado NPC que vende items por event coins.
+* Fixado vários bugs no mapa e no datapack.
