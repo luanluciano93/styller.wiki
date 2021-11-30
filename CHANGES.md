@@ -1,8 +1,8 @@
-Version 2021
+Versão 2021
 
 * Reestruturação para TFS 1.4.
 
-Version 2019
+Versão 2019
 
 * Substituído sistema de vip para premium.
 * Reformulado todas as quests do mapa.
