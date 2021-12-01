@@ -8,4 +8,5 @@
 * Battlefield
 * Zombie
 
-
+### Outros
+* Event Coin
