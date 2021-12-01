@@ -10,3 +10,4 @@
 
 ### Outros
 * Event Coin
+* Stamina Refill
