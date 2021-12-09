@@ -1,5 +1,6 @@
 Versão 2021
 
+* Arrumado diversões erros de spawn e mapa.
 * Reestruturação para TFS 1.4.
 
 Versão 2019
