@@ -26,6 +26,7 @@
 * Bless automático até level 50.
 * ServerSave de 3 em 3 horas.
 * Clean Database
+* Items comprados no site marcados com o nome do comprador.
 
 ## Futuros updates:
 * adicionar o auto loot.
