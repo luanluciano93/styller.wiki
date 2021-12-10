@@ -1,6 +1,20 @@
-Welcome to the styller wiki!
+# Welcome to the styller wiki!
 
-Futuros updates:
+## Sistemas
+* Task e boss room
+* Auction System (trade offline)
+* Achievements
+* Daily Quest
+* **Training Offline**
+
+## Eventos
+* Battlefield
+* Zombie
+* Duca
+* Safezone
+* Capture the Flag
+
+## Futuros updates:
 * adicionar o auto loot.
 * adicionar married system.
 * upgrade system.
