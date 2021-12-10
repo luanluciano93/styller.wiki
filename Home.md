@@ -14,6 +14,17 @@
 * Safezone
 * Capture the Flag
 
+## Items Premium
+
+## Outros
+* Event Coin.
+* Stamina Refill.
+* Player Premium ganha 20% a mais de experiência dos monstros.
+* Anuncio de mortes por jogadores.
+* Anti-MC (máximo 4 por IP)
+* Recompensa por level.
+* Bless automático até level 50.
+
 ## Futuros updates:
 * adicionar o auto loot.
 * adicionar married system.
