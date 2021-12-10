@@ -1,19 +1,13 @@
+## Sistemas
+* Task e boss room
 * Auction System (trade offline)
-* Battlefield Event
-* Zombie Event
-* Duca Event
-* Training Offline
+* Achievements
+* Daily Quest
+* **Training Offline**
 
-TASK SYSTEM E BOSS ROOM
-
-AUCTION SYSTEM (TRADE OFFLINE)
-
-DUCA EVENTO
-
-BATTLEFIELD EVENTO
-
-ZUMBI EVENTO
-
-ACHIEVEMENTS
-
-DAILY QUEST
+## Eventos
+* Battlefield
+* Zombie
+* Duca
+* Safezone
+* Capture the Flag
