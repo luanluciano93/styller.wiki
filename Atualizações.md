@@ -1,10 +1,8 @@
-Versão 2021
-
+## Versão 2021
 * Arrumado diversões erros de spawn e mapa.
 * Reestruturação para TFS 1.4.
 
-Versão 2019
-
+## Versão 2019
 * Substituído sistema de vip para premium.
 * Reformulado todas as quests do mapa.
 * Reformulado para novo sistema de trainers.
