@@ -25,6 +25,7 @@
 * Recompensa por level.
 * Bless automático até level 50.
 * ServerSave de 3 em 3 horas.
+* Clean Database
 
 ## Futuros updates:
 * adicionar o auto loot.
