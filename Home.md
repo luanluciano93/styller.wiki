@@ -24,6 +24,7 @@
 * Anti-MC (máximo 4 por IP)
 * Recompensa por level.
 * Bless automático até level 50.
+* ServerSave de 3 em 3 horas.
 
 ## Futuros updates:
 * adicionar o auto loot.
