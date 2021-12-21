@@ -1,4 +1,4 @@
-# Server Info
+# Server Info - Styller
 
 ## Cidades
 1. Blood City
