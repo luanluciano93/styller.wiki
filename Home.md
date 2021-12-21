@@ -1,9 +1,9 @@
 # Server Info
 
 ## Cidades
-1. * Blood City
-2. * Tiquanda
-3. * Premium Island
+1. Blood City
+2. Tiquanda
+3. Premium Island
 
 ## Sistemas
 * [Tasks System](https://github.com/luanluciano93/styller/wiki/Tasks)
