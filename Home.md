@@ -1,11 +1,18 @@
-# Welcome to the styller wiki!
+# Server Info
+
+## Cidades
+1. * Blood City
+2. * Tiquanda
+3. * Premium Island
 
 ## Sistemas
-* Task e boss room
-* Auction System (trade offline)
-* Achievements
+* [Tasks System](https://github.com/luanluciano93/styller/wiki/Tasks)
+* Boss Room
+* Trade Offline
+* [Achievements](https://github.com/luanluciano93/styller/wiki/Achievements)
 * Daily Quest
 * **Training Offline**
+* [Quests](https://github.com/luanluciano93/styller/wiki/Quests)
 
 ## Eventos
 * Battlefield
@@ -14,13 +21,13 @@
 * Safezone
 * Capture the Flag
 
-## Items Premium
-
-## Outros
+## Items Custom
 * Event Coin.
 * Stamina Refill.
+
+## Outros
 * Player Premium ganha 20% a mais de experiência dos monstros.
-* Anuncio de mortes por jogadores.
+* Deathcast: Anuncio de mortes por jogadores.
 * Anti-MC (máximo 4 por IP)
 * Recompensa por level.
 * Bless automático até level 50.
