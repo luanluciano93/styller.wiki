@@ -23,7 +23,8 @@
 
 ## Items Custom
 * Event Coin.
-* Stamina Refill.
+* Stamina Refill [12328]
+* Addon Doll [9693]
 
 ## Outros
 * Player Premium ganha 20% a mais de experiência dos monstros.
