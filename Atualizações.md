@@ -1,4 +1,19 @@
 ## Versão 2021
+* Atualização para TF 1.5
+* Adicionado Deathcast channel
+* Correção provisória de bug no bless.
+* Retirado entrada de itens do shop por onThink
+* Alterado para 15 dias o tempo do player inativo perder a house.
+* Adicionado addon doll e stamina refill
+* Adicionado script para melhor configuração do server (styllerConfig.lua)
+* Adicionado raids.
+* Adicionado trade offline complexo.
+* Alterado todas as spells para free account.
+* Reescrito o código de todos os talkactions.
+* Adicionado guild broadcast.
+* Adicionado war sytem por talkactions.
+* Atualizado spells.
+* Algumas alterações no mapa.
 * Arrumado diversões erros de spawn e mapa.
 * Reestruturação para TFS 1.4.
 
