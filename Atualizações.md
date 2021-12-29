@@ -1,5 +1,5 @@
 ## Versão 2021
-* Atualização para TF 1.5
+* Atualização para TFS 1.5
 * Adicionado Deathcast channel
 * Correção provisória de bug no bless.
 * Retirado entrada de itens do shop por onThink
