@@ -10,7 +10,7 @@
 * Boss Room
 * Trade Offline
 * [Achievements](https://github.com/luanluciano93/styller/wiki/Achievements)
-* Daily Quest
+* Daily Reward
 * **Training Offline**
 * [Quests](https://github.com/luanluciano93/styller/wiki/Quests)
 * [Raids](https://github.com/luanluciano93/styller/wiki/Raids)
