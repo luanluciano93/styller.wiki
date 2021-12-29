@@ -9,4 +9,5 @@ local BOSSES = {
 
 # Achievements
 
-* **Bluebarian**: Obtido usando 500 Blueberry Bushes.
+* **Bluebarian**: Obtido usando 500 Blueberry Bushes. [2 pontos]
+* **Jinx**: Obtido após usar 500 Lottery Tickets não premiados (os bons não contam). [2 pontos]
