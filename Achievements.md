@@ -9,4 +9,4 @@ local BOSSES = {
 
 # Achievements
 
-*** Bluebarian:** Obtido usando 500 Blueberry Bushes.
+# **Bluebarian**: Obtido usando 500 Blueberry Bushes.
