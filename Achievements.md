@@ -6,3 +6,7 @@ local BOSSES = {
 	["stonecracker"] = {storage = Storage.achievements.stonecracker, achievement = 6}, -- Just Cracked Me Up!
 	["leviathan"] = {storage = Storage.achievements.leviathan, achievement = 7} -- The Drowned Sea God
 }
+
+# Achievements
+
+* Bluebarian: Obtido usando 500 Blueberry Bushes.
