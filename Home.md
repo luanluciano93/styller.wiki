@@ -44,5 +44,4 @@
 * upgrade system.
 * arrumar segunda promotion
 * colocar yalahari quest
-* testar todas as função locais de addEvents
 * configurar o daily quest.
