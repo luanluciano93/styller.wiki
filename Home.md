@@ -15,6 +15,7 @@
 * **Training Offline**
 * [Quests](https://github.com/luanluciano93/styller/wiki/Quests)
 * [Raids](https://github.com/luanluciano93/styller/wiki/Raids)
+* Guild Points
 
 ## Eventos
 * Battlefield
