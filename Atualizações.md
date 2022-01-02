@@ -1,3 +1,9 @@
+## Versão 2022
+* Reestruturado arquivo clean_database.
+* Adicionado sistema de guild points.
+* Fixado dupla checagem no talkaction war
+* Deletado database znote (agora fica no wiki do projeto no github)
+
 ## Versão 2021
 * Atualização para TFS 1.5
 * Adicionado Deathcast channel
