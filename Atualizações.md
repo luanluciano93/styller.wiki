@@ -1,4 +1,6 @@
 ## Versão 2022
+* Add Lottery System
+* Retirado 'dofile' para o configStyller.
 * Reestruturado arquivo clean_database.
 * Adicionado sistema de guild points.
 * Fixado dupla checagem no talkaction war
