@@ -1,4 +1,8 @@
 ## Versão 2022
+* Fixado bug bless.
+* Fixado alguns loots de montros.
+* Fixado erro na schema.sql
+* Update Items Vips.
 * Add Lottery System
 * Retirado 'dofile' para o configStyller.
 * Reestruturado arquivo clean_database.
