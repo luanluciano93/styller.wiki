@@ -26,9 +26,7 @@
 * Capture the Flag
 
 ## Items Custom
-* Event Coin.
-* Stamina Refill [12328]
-* Addon Doll [9693]
+* [Items Custom](https://github.com/luanluciano93/styller/wiki/Items-Custom)
 
 ## Outros
 * Player Premium ganha 20% a mais de experiência dos monstros.
