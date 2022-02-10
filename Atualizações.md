@@ -1,14 +1,14 @@
 ## Versão 2022
-• Fixado diferença de attackspeed de Sorcerer.
-• Fixado spell "exevo flam hur"
-• Reconstruído script customConfig
-• Ajustado diversos scripts colocando as variáveis e funções locais para dentro da função principal.
-• Mudança em alguns scripts da função removeMoney para removeTotalMoney.
-• Reajustado a função de exhaustion principal e reajuste dela em vários scripts.
-• Update no script bank.lua em NPCS.
-• Colocado logCommand no alladdons.lua
-• Removido linha duplicada no wars.lua
-• Adicionado os items Special Coin e Premium Token.
+* Fixado diferença de attackspeed de Sorcerer.
+* Fixado spell "exevo flam hur"
+* Reconstruído script customConfig
+* Ajustado diversos scripts colocando as variáveis e funções locais para dentro da função principal.
+* Mudança em alguns scripts da função removeMoney para removeTotalMoney.
+* Reajustado a função de exhaustion principal e reajuste dela em vários scripts.
+* Update no script bank.lua em NPCS.
+* Colocado logCommand no alladdons.lua
+* Removido linha duplicada no wars.lua
+* Adicionado os items Special Coin e Premium Token.
 * Fixado bug bless.
 * Fixado alguns loots de montros.
 * Fixado erro na schema.sql
