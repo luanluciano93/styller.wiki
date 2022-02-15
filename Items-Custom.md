@@ -20,5 +20,7 @@
 * Addon Doll ![Addon Doll](https://www.tibiawiki.com.br/images/6/6a/Jester_Doll.gif)
 * Stamina Refill ![Stamina Refill](https://www.tibiawiki.com.br/images/9/91/Interdimensional_Potion.gif)
 * Premium Token ![Premium Token](https://www.tibiawiki.com.br/images/e/ef/Christmas_Token.gif)
-* Event Token ![Event Token](https://www.tibiawiki.com.br/images/7/7f/Vampire_Lord_Token.gif)
+* Event Token ![Event Token](https://www.tibiawiki.com.br/images/6/65/Cultish_Symbol.gif)
 * Special Coin (1kk)![Special Coin](https://www.tibiawiki.com.br/images/f/f9/Spooky_Blue_Eye.gif)
+* Special Coin (1kk)![Special Coin](https://www.tibiawiki.com.br/images/f/f9/Spooky_Blue_Eye.gif)
+* Premium Scroll - ID 8694 ![premium scroll](https://www.tibiawiki.com.br/images/d/db/Deed_of_Ownership.gif)
