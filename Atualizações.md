@@ -1,4 +1,10 @@
 ## Versão 2022
+* Adicionado checagem de house na cidade premium para jogador não premium.
+* Adicionado premium scroll (ID 8694).
+* Trocado ID do event coin de 9020 para 12411.
+* Ajustado loot do Pirate Skeleton que estava dando special coin.
+* Criado script para verificar sistema de trainer e adicionado no mapa em todos os tiles das salas de trainer.
+* Fixado os scripts aol e znote_shop que estavam errados após a última atualização.
 * Fixado diferença de attackspeed de Sorcerer.
 * Fixado spell "exevo flam hur"
 * Reconstruído script customConfig
