@@ -3,7 +3,7 @@
 
 ### Powergamers
 `ALTER TABLE znote_players 
-ADD exphist_lastexp` bigint NOT NULL DEFAULT '0',
+ADD exphist_lastexp bigint NOT NULL DEFAULT '0',
 ADD exphist1 bigint NOT NULL DEFAULT '0',
 ADD exphist2 bigint NOT NULL DEFAULT '0',
 ADD exphist3 bigint NOT NULL DEFAULT '0',
@@ -11,7 +11,7 @@ ADD exphist4 bigint NOT NULL DEFAULT '0',
 ADD exphist5 bigint NOT NULL DEFAULT '0',
 ADD exphist6 bigint NOT NULL DEFAULT '0',
 ADD exphist7 bigint NOT NULL DEFAULT '0',
-ADD onlinetimetoday` mediumint unsigned NOT NULL DEFAULT '0',
+ADD onlinetimetoday mediumint unsigned NOT NULL DEFAULT '0',
 ADD onlinetime1 mediumint unsigned NOT NULL DEFAULT '0',
 ADD onlinetime2 mediumint unsigned NOT NULL DEFAULT '0',
 ADD onlinetime3 mediumint unsigned NOT NULL DEFAULT '0',
