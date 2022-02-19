@@ -1,5 +1,5 @@
 ### Guild Shop
-* ALTER TABLE `znote_accounts` ADD `guild_points` smallint unsigned NOT NULL DEFAULT '0';
+`ALTER TABLE znote_accounts ADD guild_points smallint unsigned NOT NULL DEFAULT '0';`
 
 ### Powergamers
 * ALTER TABLE `znote_players` 
