@@ -1,4 +1,10 @@
 ## Versão 2022
+* Respawn Ushuriel com no logout.
+* Fixado erro nas alavancas.
+* Fixado erro da recompensa da inquisition quest.
+* Reescrito alguns arquivos com ajuste de necessidade de slot e capacidade para adquirir recompensas.
+* Fixado erro no script bank.
+* Ajustado novo ID do event token.
 * Adicionado checagem de house na cidade premium para jogador não premium.
 * Adicionado premium scroll (ID 8694).
 * Trocado ID do event coin de 9020 para 12411.
