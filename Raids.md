@@ -18,3 +18,6 @@
 * Deadeye Devious
 * Lethal Lissy
 * Brutus Bloodbeard
+
+## Raid Others
+* Giant Spider Wyda
