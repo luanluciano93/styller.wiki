@@ -1,4 +1,10 @@
 ## Versão 2022
+* Adicionado alguns jungle grass no mapa.
+* Adicionado alguns fragile ices no mapa.
+* Deletado o revscript /pos (conflito).
+* Atualizado o event onTargetCombat.
+* Adicionado raid de Giant Spider Wyda.
+* Adicionado ao NPC Obi para vender empty goldfish bowl.
 * Respawn Ushuriel com no logout.
 * Fixado erro nas alavancas.
 * Fixado erro da recompensa da inquisition quest.
