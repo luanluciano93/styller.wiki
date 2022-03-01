@@ -1,4 +1,8 @@
 ## Versão 2022
+* Adicionado um "buraco" de entrada na cave de GS (estava sem).
+* Adicionado script para limitar total de itens por tile.
+* Arrumado NPC Riona que estava com dois parâmetros de shop_buyable.
+* Ajustado script do bank.lua
 * Adicionado alguns jungle grass no mapa.
 * Adicionado alguns fragile ices no mapa.
 * Deletado o revscript /pos (conflito).
@@ -9,7 +13,6 @@
 * Fixado erro nas alavancas.
 * Fixado erro da recompensa da inquisition quest.
 * Reescrito alguns arquivos com ajuste de necessidade de slot e capacidade para adquirir recompensas.
-* Fixado erro no script bank.
 * Ajustado novo ID do event token.
 * Adicionado checagem de house na cidade premium para jogador não premium.
 * Adicionado premium scroll (ID 8694).
