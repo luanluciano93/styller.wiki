@@ -1,4 +1,6 @@
 ## Versão 2022
+* Retirado monstros de versões mais atualizadas.
+* Mudança de arquivo do maxItemsPerTile e add no configCustom.
 * Adicionado um "buraco" de entrada na cave de GS (estava sem).
 * Adicionado script para limitar total de itens por tile.
 * Arrumado NPC Riona que estava com dois parâmetros de shop_buyable.
