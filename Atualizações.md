@@ -1,4 +1,9 @@
 ## Versão 2022
+* Ajustado chests de quests.
+* Ajustado extra exp para jogadores premium.
+* Ajustado script database-clean.
+* Adicionado tabuleiro de xadrez e script para limpa-lo.
+* Fixado erro de mensagem ao abrir o death channel.
 * Retirado monstros de versões mais atualizadas.
 * Mudança de arquivo do maxItemsPerTile e add no configCustom.
 * Adicionado um "buraco" de entrada na cave de GS (estava sem).
